@@ -4,6 +4,7 @@
 
 | Prediction timestamp | Professional briefing | Full audit | Sealed Journal |
 |---|---|---|---|
+| 2026-12-12T22:00:12.968424+00:00 | [8d0221cd-0382-5e43-a57a-8bcff5dc4259](2026-12-13/8d0221cd-0382-5e43-a57a-8bcff5dc4259/briefing.md) | [Full audit](2026-12-13/8d0221cd-0382-5e43-a57a-8bcff5dc4259/explainability.md) | [Journal](2026-12-13/8d0221cd-0382-5e43-a57a-8bcff5dc4259/journal.json) |
 | 2026-12-11T22:00:13.256239+00:00 | [b3ed036c-ac5b-5be2-afda-7c3423479e19](2026-12-12/b3ed036c-ac5b-5be2-afda-7c3423479e19/briefing.md) | [Full audit](2026-12-12/b3ed036c-ac5b-5be2-afda-7c3423479e19/explainability.md) | [Journal](2026-12-12/b3ed036c-ac5b-5be2-afda-7c3423479e19/journal.json) |
 | 2026-12-08T23:11:09.556257+00:00 | [fae46a12-58f0-51a0-ba57-8d7163c85821](2026-12-09/fae46a12-58f0-51a0-ba57-8d7163c85821/briefing.md) | [Full audit](2026-12-09/fae46a12-58f0-51a0-ba57-8d7163c85821/explainability.md) | [Journal](2026-12-09/fae46a12-58f0-51a0-ba57-8d7163c85821/journal.json) |
 | 2026-12-07T22:00:17.417815+00:00 | [3b64e30d-ab06-58de-acb6-1191b31b9915](2026-12-08/3b64e30d-ab06-58de-acb6-1191b31b9915/briefing.md) | [Full audit](2026-12-08/3b64e30d-ab06-58de-acb6-1191b31b9915/explainability.md) | [Journal](2026-12-08/3b64e30d-ab06-58de-acb6-1191b31b9915/journal.json) |
